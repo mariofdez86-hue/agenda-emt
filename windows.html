@@ -100,30 +100,82 @@
     <a class="btn" href="https://github.com/mariofdez86-hue/agenda-emt/releases/latest/download/AgendaBus-Windows.msi">
         ⬇ Descargar para Windows
     </a>
-    <p class="meta">Instalador .msi · unos 64 MB · Windows 10 y 11 (64 bits)</p>
+    <p class="meta">Instalador .msi · unos 69 MB · Windows 10 y 11 (64 bits)</p>
 </section>
 
 <section>
-    <h2>⚠️ Windows te va a avisar. Es normal.</h2>
+    <h2>⚠️ Te van a saltar dos avisos. Los dos son normales.</h2>
     <p>
-        Al abrir el instalador saldrá una pantalla azul que dice
-        <strong>«Windows protegió su PC»</strong>. No es que el archivo tenga nada raro:
-        pasa con todos los programas que no llevan una firma digital de pago, y esta app
-        la hago yo por mi cuenta.
+        El instalador <strong>no lleva firma digital</strong>, que es un certificado de pago
+        de varios cientos de euros al año. Sin él, el navegador y Windows avisan de que no
+        saben quién ha hecho el programa. No es que el archivo tenga nada raro: es que esta
+        app la hago yo por mi cuenta y no hay una empresa detrás pagando la firma.
+    </p>
+
+    <h3 style="color:#DCE8F8;font-size:0.95rem;margin:14px 0 6px">1. Al descargar</h3>
+    <p>
+        Chrome y Edge bloquean los instaladores sin firma. Suele verse abajo o arriba a la
+        derecha, como <strong>«Archivo bloqueado»</strong> o <strong>«No se descargan
+        habitualmente»</strong>. El archivo <em>no llega a guardarse</em>, así que parece que
+        la descarga no funciona.
+    </p>
+    <div class="aviso">
+        <p style="margin:0 0 6px"><strong>En Chrome:</strong> en la descarga bloqueada,
+        pulsa los tres puntos <code>⋮</code> y elige <strong>Conservar</strong>.</p>
+        <p style="margin:0 0 6px"><strong>En Edge:</strong> los tres puntos
+        <code>···</code> → <strong>Conservar</strong> → <strong>Mostrar más</strong> →
+        <strong>Conservar de todas formas</strong>.</p>
+        <p style="margin:0"><strong>En Firefox:</strong> si avisa, pulsa la flecha de la
+        descarga y elige <strong>Permitir descarga</strong>.</p>
+    </div>
+
+    <h3 style="color:#DCE8F8;font-size:0.95rem;margin:14px 0 6px">2. Al abrirlo</h3>
+    <p>
+        Saldrá una pantalla azul que dice <strong>«Windows protegió su PC»</strong>.
+        El botón para seguir está escondido a propósito.
     </p>
     <div class="aviso">
         <p style="margin:0">
-            Para continuar: pulsa <strong>Más información</strong> y luego
+            Pulsa <strong>Más información</strong> y luego
             <strong>Ejecutar de todas formas</strong>.
         </p>
     </div>
 </section>
 
 <section>
+    <h2>Si no hay manera</h2>
+    <p>Por orden, lo que suele ser:</p>
+    <ol>
+        <li>
+            <strong>Comprueba que el archivo bajó entero.</strong> En la carpeta de
+            Descargas tiene que pesar unos <strong>69 MB</strong>. Si pesa bastante menos,
+            la descarga se cortó: bórralo y vuelve a bajarlo.
+        </li>
+        <li>
+            <strong>Si tienes antivirus de pago</strong> (Avast, Norton, McAfee…), puede
+            haberlo mandado a cuarentena sin decir nada. Mira el historial del antivirus,
+            <strong>restaura el archivo</strong> y, si hace falta, añade una excepción.
+            Windows Defender a secas no suele dar este problema.
+        </li>
+        <li>
+            <strong>Si dice «ya hay otra versión instalada»</strong> o da un error con un
+            número (1638, 2502, 2503), eso no es el antivirus: es una instalación anterior
+            a medias. Ve a <strong>Configuración → Aplicaciones</strong>, desinstala
+            <strong>AgendaBus</strong> y vuelve a instalarlo. <em>No se pierden tus datos</em>:
+            están en tu carpeta de usuario, no dentro del programa.
+        </li>
+    </ol>
+    <p>
+        Si sigue sin dejarte, escríbeme con <strong>una foto del mensaje</strong> y te digo
+        qué es. Con la foto se ve en un minuto; sin ella, a adivinar.
+    </p>
+</section>
+
+<section>
     <h2>Cómo se instala</h2>
     <ol>
         <li>Descarga el archivo con el botón de arriba.</li>
-        <li>Ábrelo (doble clic) y pasa el aviso de Windows como se explica arriba.</li>
+        <li>Ábrelo (doble clic) y pasa los avisos como se explica arriba.</li>
         <li>Se instala solo, sin pedir contraseña de administrador.</li>
         <li>Búscala en el menú Inicio como <strong>AgendaBus</strong>.</li>
     </ol>
